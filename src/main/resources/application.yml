@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3308/library_db?useSSL=false&serverTimezone=Asia/Shanghai
+    username: root
+    password: 233223 # 你的MySQL密码
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: update # 自动建表
+    show-sql: true
